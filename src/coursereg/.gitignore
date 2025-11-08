@@ -1,0 +1,30 @@
+# === Java build files ===
+*.class
+*.jar
+*.war
+*.ear
+
+# === Compiled output directories ===
+/bin/
+/out/
+
+# === Local runtime data ===
+data.ser
+
+# === IDE / Editor settings ===
+.vscode/
+.idea/
+*.iml
+
+# === OS-specific files ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Logs and temp files ===
+*.log
+*.tmp
+
+# === Backup files ===
+*~
+*.bak
